@@ -1,8 +1,0 @@
-{
-	"autodeskProduct": "Fusion",
-	"type": "script",
-	"author": "",
-	"description": {"": "Dump mass, CoM and inertia of every body to mass_dump.json (read-only)"},
-	"supportedOS": "windows|mac",
-	"editEnabled": true
-}

@@ -14,7 +14,6 @@ Firmware and bench/vibration test tools for the Modular Camera System (MCS) payl
   - `compare_images.py`: before/after image comparison.
   - `can_watch.py`: CAN frame viewer for the Waveshare adapter.
   - `lab_tests/lepton_capture.py`: early Lepton capture helper.
-  - `MassDump/`: Fusion 360 script that dumps mass properties.
   - `x64/`, `x86/`: Waveshare ControlCANFD library used by the CAN scripts.
 
 Test logs, images and CSV results are not tracked (see `.gitignore`).
