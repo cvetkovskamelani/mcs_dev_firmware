@@ -1,0 +1,23 @@
+# CCS build output and IDE caches
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*_linkInfo.xml
+.clangd/
+.theia/
+.launches/
+
+# Python
+__pycache__/
+*.pyc
+
+# Test results (logs, images, CSVs, Fusion dumps) stay local
+HC*_*.txt
+*.png
+*.csv
+mass_dump.json
+ref_dump.json
+mass_fix_log.json
